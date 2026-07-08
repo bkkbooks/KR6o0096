@@ -1,0 +1,51 @@
+canonical_identifier: bkk:krp/KR6o0096/v1
+canonical_location: https://kanripo.org/bkk/KR6o0096/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6o0096_001.yaml, hash: 'sha256:e1b19ef772ee497210fb058b5daf703492ec7954e211cff43b5b77843349321e'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6o0096_001.markers.yaml, hash: 'sha256:5e3c1dec8f393de2a7951a58956f34cf967294fa4800d49f2f59276e5be89d05'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 12316
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6o0096_T_001-0593b24.h.1
+    span:
+    - body
+    - 0
+    - 12316
+  label: 釋摩訶衍論私記
+  type: section
+  level: 2
+metadata:
+  title: 釋摩訶衍論私記
+  identifiers:
+    krp: KR6o0096
+    canon: T
+    vol: '69'
+    'no': '2289'
+  tags:
+    kr-categories: KR6o
+  source:
+    repository: tls-texts
+    path: data/tls/KR6o0096.xml
+  edition:
+    short: bkk
+hash: sha256:6d7fb8f66c1dfdcfd699a3311232ffa2a4e19563835bbb064699bf4bcb43d31d
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T
